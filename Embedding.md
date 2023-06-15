@@ -9,5 +9,7 @@ The nksEmbeddedPlayerHelper script gets the relevant data through Apex and then 
 - Copy the embedding code on the video file and paste it into your website of choice.
 - Add the website's URL in the CORS list in Setup.
 
+PS: Remember to publish the community.
+
 ### Easy way to test Lightning Out - Create a Github site where you can embed your Lightning Out code:
 - https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
