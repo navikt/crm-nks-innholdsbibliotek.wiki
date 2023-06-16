@@ -1,5 +1,6 @@
 Embedding works by using Lightning Out. 
 The nksEmbeddedPlayerHelper script gets the relevant data through Apex and then builds the video HTML-tag with the data. The nksEmbeddedPlayer.cmp file displays the HTML-data.
+When a new URL is planning to embed a video, remember to add the site's URL in the CORS list in Setup, otherwise visitors will get a 401 Unauthorized error.
 
 
 ## When creating a scratch org
