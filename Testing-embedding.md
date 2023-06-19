@@ -11,6 +11,7 @@ When a new URL is planning to embed a video, remember to add the site's URL in t
 - Add the website's URL in the CORS list in Setup.
 
 PS: Remember to publish the community.
+P.P.S: Subtitles do not work internally in Salesforce (only in Experience + Externally). This is due to CSP "media-src 'self'.
 
 ### Easy way to test Lightning Out - Create a Github site where you can embed your Lightning Out code:
 - https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
